@@ -1,0 +1,13 @@
+{
+  "loot_table": "minecraft:chests/bastion_other",
+  "fallback_blocks": {
+    "minecraft:blackstone": 4000,
+    "minecraft:polished_blackstone_bricks": 3000,
+    "minecraft:polished_blackstone": 1500,
+    "minecraft:basalt": 800,
+    "minecraft:gilded_blackstone": 150,
+    "minecraft:chiseled_polished_blackstone": 100,
+    "minecraft:chain": 100
+  },
+  "fraction": 0.09
+}

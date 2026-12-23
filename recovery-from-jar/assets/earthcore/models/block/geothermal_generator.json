@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "earthcore:block/geothermal_generator_front",
+    "down": "earthcore:block/geothermal_generator_bottom",
+    "up": "earthcore:block/geothermal_generator_top",
+    "north": "earthcore:block/geothermal_generator_front",
+    "south": "earthcore:block/geothermal_generator_back",
+    "east": "earthcore:block/geothermal_generator_left",
+    "west": "earthcore:block/geothermal_generator_right"
+  }
+}

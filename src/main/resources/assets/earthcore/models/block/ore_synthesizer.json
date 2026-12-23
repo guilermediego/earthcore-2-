@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "earthcore:block/ore_synthesizer_front",
+    "down": "earthcore:block/ore_synthesizer_bottom",
+    "up": "earthcore:block/ore_synthesizer_top",
+    "north": "earthcore:block/ore_synthesizer_front",
+    "south": "earthcore:block/ore_synthesizer_back",
+    "east": "earthcore:block/ore_synthesizer_left",
+    "west": "earthcore:block/ore_synthesizer_right"
+  }
+}

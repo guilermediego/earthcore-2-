@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "earthcore:block/loot_extractor_front",
+    "down": "earthcore:block/loot_extractor_bottom",
+    "up": "earthcore:block/loot_extractor_top",
+    "north": "earthcore:block/loot_extractor_front",
+    "south": "earthcore:block/loot_extractor_back",
+    "east": "earthcore:block/loot_extractor_left",
+    "west": "earthcore:block/loot_extractor_right"
+  }
+}

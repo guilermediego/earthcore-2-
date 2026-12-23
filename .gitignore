@@ -1,0 +1,10 @@
+.gradle/
+build/
+run/
+.idea/
+*.iml
+
+.claude/state/
+.claude/settings.local.json
+__pycache__/
+build.log

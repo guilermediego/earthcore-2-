@@ -1,0 +1,31 @@
+{
+  "loot_table": "minecraft:chests/end_city_treasure",
+  "templates": [
+    "minecraft:end_city/base_floor",
+    "minecraft:end_city/base_roof",
+    "minecraft:end_city/second_floor_1",
+    "minecraft:end_city/second_floor_2",
+    "minecraft:end_city/second_roof",
+    "minecraft:end_city/third_floor_1",
+    "minecraft:end_city/third_floor_2",
+    "minecraft:end_city/third_roof",
+    "minecraft:end_city/tower_base",
+    "minecraft:end_city/tower_piece",
+    "minecraft:end_city/tower_floor",
+    "minecraft:end_city/tower_top",
+    "minecraft:end_city/fat_tower_base",
+    "minecraft:end_city/fat_tower_middle",
+    "minecraft:end_city/fat_tower_top",
+    "minecraft:end_city/bridge_piece",
+    "minecraft:end_city/bridge_end",
+    "minecraft:end_city/ship"
+  ],
+  "fallback_blocks": {
+    "minecraft:purpur_block": 6000,
+    "minecraft:purpur_pillar": 1500,
+    "minecraft:purpur_stairs": 800,
+    "minecraft:end_stone_bricks": 3000,
+    "minecraft:end_rod": 200
+  },
+  "fraction": 0.09
+}

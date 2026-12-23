@@ -1,0 +1,15 @@
+{
+  "loot_table": "minecraft:chests/igloo_chest",
+  "templates": [
+    "minecraft:igloo/top",
+    "minecraft:igloo/middle",
+    "minecraft:igloo/bottom"
+  ],
+  "fallback_blocks": {
+    "minecraft:snow_block": 110,
+    "minecraft:ice": 8,
+    "minecraft:white_carpet": 8,
+    "minecraft:red_carpet": 3,
+    "minecraft:oak_planks": 6
+  }
+}

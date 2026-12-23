@@ -1,0 +1,191 @@
+Initialized native services in: /home/codespace/.gradle/native
+Initialized jansi services in: /home/codespace/.gradle/native
+The current JVM process isn't compatible with build requirement. The maximum heap size is insufficient.
+
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Starting process 'Gradle build daemon'. Working directory: /home/codespace/.gradle/daemon/9.8.2 Command: /usr/local/sdkman/candidates/java/25.0.5.0+2-ms/bin/java --add-opens=java.base/java.lang=ALL-UNNAMED --add-opens=java.base/java.lang.invoke=ALL-UNNAMED --add-opens=java.base/java.util=ALL-UNNAMED --add-opens=java.prefs/java.util.prefs=ALL-UNNAMED --add-exports=jdk.compiler/com.sun.tools.javac.api=ALL-UNNAMED --add-exports=jdk.compiler/com.sun.tools.javac.util=ALL-UNNAMED --add-opens=java.base/java.nio.charset=ALL-UNNAMED --add-opens=java.base/java.net=ALL-UNNAMED --add-opens=java.base/java.util.concurrent=ALL-UNNAMED --add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED --add-opens=java.xml/javax.xml.namespace=ALL-UNNAMED --add-opens=java.base/java.time=ALL-UNNAMED --sun-misc-unsafe-memory-access=allow --enable-native-access=ALL-UNNAMED -Xmx2G -Dfile.encoding=UTF-8 -Duser.country -Duser.language=en -Duser.variant -cp /usr/local/sdkman/candidates/gradle/9.8.2/lib/gradle-daemon-main-9.8.2.jar -javaagent:/usr/local/sdkman/candidates/gradle/9.8.2/lib/agents/gradle-instrumentation-agent-9.8.2.jar org.gradle.launcher.daemon.bootstrap.GradleDaemon 9.8.2
+Successfully started process 'Gradle build daemon'
+An attempt to start the daemon took 2.023 secs.
+The client will now receive all logging from the daemon (pid: 12174). The daemon log file: /home/codespace/.gradle/daemon/9.8.2/daemon-12174.out.log
+Daemon will be stopped at the end of the build 
+Using 2 worker leases.
+Operational build model parameters: {cachingModelBuilding=false, configurationCache=false, configurationCacheDisabledReason=null, configurationCacheParallelLoad=false, configurationCacheParallelStore=false, configureOnDemand=false, invalidateCoupledProjects=false, isolatedProjects=false, isolatedProjectsDiagnostics=false, isolatedProjectsDangerouslyIgnoreProblems=false, modelAsProjectDependency=false, modelBuilding=false, parallelModelBuilding=false, parallelProjectConfiguration=false, parallelProjectExecution=false, vintage=true}
+Received JVM installation metadata from '/usr/local/sdkman/candidates/java/25.0.5.0+2-ms': {JAVA_HOME=/usr/local/sdkman/candidates/java/25.0.5.0+2-ms, JAVA_VERSION=25.0.5.0.2, JAVA_VENDOR=Microsoft, RUNTIME_NAME=OpenJDK Runtime Environment, RUNTIME_VERSION=25.0.5.0.2+1-LTS, VM_NAME=OpenJDK 64-Bit Server VM, VM_VERSION=25.0.5.0.2+1-LTS, VM_VENDOR=Microsoft, OS_ARCH=amd64}
+Watching the file system is configured to be enabled if available
+Not watching /workspaces/earthcore-2- since the file system is not supported
+File system watching is active
+Starting Build
+Settings evaluated using settings file '/workspaces/earthcore-2-/settings.gradle'.
+Projects loaded. Root project using build file '/workspaces/earthcore-2-/build.gradle'.
+Included projects: [root project 'earthcore']
+
+> Configure project :
+Evaluating root project 'earthcore' using build file '/workspaces/earthcore-2-/build.gradle'.
+Resolved plugin [id: 'java-library']
+Resolved plugin [id: 'net.neoforged.moddev', version: '2.0.141']
+Creating Minecraft artifacts without recompilation.
+All projects evaluated.
+Task name matched 'build'
+Selected primary task 'build' from project :
+Starting process 'command '/usr/local/sdkman/candidates/java/21.0.13.0+2-ms/bin/java''. Working directory: /home/codespace/.gradle/.tmp/tmp-jvm10228585871753214945probe Command: /usr/local/sdkman/candidates/java/21.0.13.0+2-ms/bin/java -Xmx32m -Xms32m -cp . JavaProbe
+Successfully started process 'command '/usr/local/sdkman/candidates/java/21.0.13.0+2-ms/bin/java''
+Received JVM installation metadata from '/usr/local/sdkman/candidates/java/21.0.13.0+2-ms': {JAVA_HOME=/usr/local/sdkman/candidates/java/21.0.13.0+2-ms, JAVA_VERSION=21.0.13.0.2, JAVA_VENDOR=Microsoft, RUNTIME_NAME=OpenJDK Runtime Environment, RUNTIME_VERSION=21.0.13.0.2+1-LTS, VM_NAME=OpenJDK 64-Bit Server VM, VM_VERSION=21.0.13.0.2+1-LTS, VM_VENDOR=Microsoft, OS_ARCH=amd64}
+Tasks to be executed: [task ':createMinecraftArtifacts', task ':compileJava', task ':processResources', task ':classes', task ':jarJar', task ':jar', task ':assemble', task ':compileTestJava', task ':processTestResources', task ':testClasses', task ':test', task ':check', task ':build']
+Tasks that were excluded: []
+Resolve mutations for :createMinecraftArtifacts (Thread[#57,included builds,5,main]) started.
+:createMinecraftArtifacts (Thread[#57,included builds,5,main]) started.
+
+> Task :createMinecraftArtifacts
+Caching disabled for task ':createMinecraftArtifacts' because:
+  Build cache is disabled
+  Implements its own caching
+Task ':createMinecraftArtifacts' is not up-to-date because:
+  Task has failed previously.
+Starting process 'command '/usr/local/sdkman/candidates/java/21.0.13.0+2-ms/bin/java''. Working directory: /workspaces/earthcore-2- Command: /usr/local/sdkman/candidates/java/21.0.13.0+2-ms/bin/java -Dstderr.encoding=UTF-8 -Dstdout.encoding=UTF-8 -Dfile.encoding=UTF-8 -Duser.country -Duser.language=en -Duser.variant -jar /home/codespace/.gradle/caches/modules-2/files-2.1/net.neoforged/neoform-runtime/2.0.18/af5a11e64f209ac5909434ac2617b6af19a02a8d/neoform-runtime-2.0.18-all.jar --home-dir /home/codespace/.gradle/caches/neoformruntime --work-dir /workspaces/earthcore-2-/build/tmp/neoformruntime run --java-executable /usr/local/sdkman/candidates/java/21.0.13.0+2-ms/bin/java --neoforge net.neoforged:neoforge:21.1.92:userdev --dist joined --write-result clientResources:/workspaces/earthcore-2-/build/moddev/artifacts/neoforge-21.1.92-client-extra-aka-minecraft-resources.jar --write-result gameJarNoRecompWithNeoForge:/workspaces/earthcore-2-/build/moddev/artifacts/neoforge-21.1.92.jar --problems-report /workspaces/earthcore-2-/build/tmp/createMinecraftArtifacts/nfrt-problem-report.json --artifact-manifest /workspaces/earthcore-2-/build/tmp/createMinecraftArtifacts/nfrt_artifact_manifest.properties --warn-on-artifact-manifest-miss
+Successfully started process 'command '/usr/local/sdkman/candidates/java/21.0.13.0+2-ms/bin/java''
+Loaded 130 artifacts from /workspaces/earthcore-2-/build/tmp/createMinecraftArtifacts/nfrt_artifact_manifest.properties
+[1m*** Started working on [4mdownloadJson[0m[0m
+ [1m[92m✓[0m Completed [4mdownloadJson[0m in 0.05s
+[1m*** Started working on [4mdownloadServer[0m[0m
+[1m*** Started working on [4mdownloadClientMappings[0m[0m
+[1m*** Started working on [4mdownloadClient[0m[0m
+ [1m[92m✓[0m Completed [4mdownloadClientMappings[0m in 0.10s
+ [1m[92m✓[0m Completed [4mdownloadClient[0m in 0.10s
+ [1m[92m✓[0m Completed [4mdownloadServer[0m in 0.11s
+[1m*** Started working on [4mmergeMappings[0m[0m
+ [1m[92m♻[0m Used cache of [4mmergeMappings[0m in 0.01s
+[1m*** Started working on [4mstripClient[0m[0m
+ [1m[92m♻[0m Used cache of [4mstripClient[0m in 0.00s
+[1m*** Started working on [4mextractServer[0m[0m
+ [1m[92m♻[0m Used cache of [4mextractServer[0m in 0.00s
+[1m*** Started working on [4mstripServer[0m[0m
+ [1m[92m♻[0m Used cache of [4mstripServer[0m in 0.00s
+[1m*** Started working on [4mmerge[0m[0m
+ [1m[92m♻[0m Used cache of [4mmerge[0m in 0.00s
+[1m*** Started working on [4mrename[0m[0m
+ [1m[92m♻[0m Used cache of [4mrename[0m in 0.00s
+[1m*** Started working on [4mbinaryPatch[0m[0m
+  [33mWARNING: [0mnet.minecraftforge:binarypatcher:1.1.1:fatjar is not present in the artifact manifest
+  ↓ https://maven.neoforged.net/releases/net/minecraftforge/binarypatcher/1.1.1/binarypatcher-1.1.1-fatjar.jar
+ ↳ Running external tool net.minecraftforge:binarypatcher:1.1.1:fatjar
+ [1m[92m✓[0m Completed [4mbinaryPatch[0m in 10.59s
+[1m*** Started working on [4mcopyUnpatchedClasses[0m[0m
+ [1m[92m✓[0m Completed [4mcopyUnpatchedClasses[0m in 2.28s
+[1m*** Started working on [4mapplyDevTransforms[0m[0m
+ ↳ Running external tool net.neoforged.installertools:installertools:4.0.12:fatjar
+ [1m[92m✓[0m Completed [4mapplyDevTransforms[0m in 3.37s
+[1m*** Started working on [4mbinaryWithNeoForge[0m[0m
+ [1m[92m✓[0m Completed [4mbinaryWithNeoForge[0m in 19.38s
+Total runtime: 38.28s
+
+Resolve mutations for :compileJava (Thread[#58,Execution worker,5,main]) started.
+:compileJava (Thread[#57,included builds,5,main]) started.
+
+> Task :compileJava
+Resource missing. [HTTP GET: https://maven.neoforged.net/releases/mezz/jei/jei-1.21.1-common-api/19.21.0.244/jei-1.21.1-common-api-19.21.0.244.pom]
+Resource missing. [HTTP GET: https://maven.neoforged.net/releases/mezz/jei/jei-1.21.1-neoforge-api/19.21.0.244/jei-1.21.1-neoforge-api-19.21.0.244.pom]
+Downloading https://maven.blamejared.com/mezz/jei/jei-1.21.1-neoforge-api/19.21.0.244/jei-1.21.1-neoforge-api-19.21.0.244.pom to /home/codespace/.gradle/.tmp/gradle_download5053294961873056375bin
+Downloading https://maven.blamejared.com/mezz/jei/jei-1.21.1-common-api/19.21.0.244/jei-1.21.1-common-api-19.21.0.244.pom to /home/codespace/.gradle/.tmp/gradle_download15488588823790292350bin
+Downloading https://maven.blamejared.com/mezz/jei/jei-1.21.1-neoforge-api/19.21.0.244/jei-1.21.1-neoforge-api-19.21.0.244.jar to /home/codespace/.gradle/.tmp/gradle_download7025240422038119408bin
+Downloading https://maven.blamejared.com/mezz/jei/jei-1.21.1-common-api/19.21.0.244/jei-1.21.1-common-api-19.21.0.244.jar to /home/codespace/.gradle/.tmp/gradle_download3658059873423129308bin
+Caching disabled for task ':compileJava' because:
+  Build cache is disabled
+Task ':compileJava' is not up-to-date because:
+  No history is available.
+The input changes require a full rebuild for incremental task ':compileJava'.
+Compilation mode: default, forking compiler
+Full recompilation is required because no incremental change information is available. This is usually caused by clean builds or changing compiler arguments.
+Compiling with toolchain '/usr/local/sdkman/candidates/java/21.0.13.0+2-ms'.
+Starting process 'Gradle Worker Daemon 1'. Working directory: /home/codespace/.gradle/workers Command: /usr/local/sdkman/candidates/java/21.0.13.0+2-ms/bin/java --add-exports=jdk.compiler/com.sun.tools.javac.api=ALL-UNNAMED --add-exports=jdk.compiler/com.sun.tools.javac.util=ALL-UNNAMED @/home/codespace/.gradle/.tmp/gradle-worker-classpath11709903827045974489txt -Xmx512m -Dfile.encoding=UTF-8 -Duser.country -Duser.language=en -Duser.variant worker.org.gradle.process.internal.worker.GradleWorkerMain 'Gradle Worker Daemon 1'
+Successfully started process 'Gradle Worker Daemon 1'
+Started Gradle worker daemon (2.044 secs) with fork options DaemonForkOptions{executable=/usr/local/sdkman/candidates/java/21.0.13.0+2-ms/bin/java, minHeapSize=null, maxHeapSize=null, jvmArgs=[--add-exports=jdk.compiler/com.sun.tools.javac.api=ALL-UNNAMED, --add-exports=jdk.compiler/com.sun.tools.javac.util=ALL-UNNAMED], keepAliveMode=DAEMON}.
+
+This JVM does not support getting OS memory, so no OS memory status updates will be broadcast
+
+> Task :compileJava
+Compiling with JDK Java compiler API.
+/workspaces/earthcore-2-/src/main/java/com/example/earthcore/EarthCore.java:32: error: cannot find symbol
+      event.registerBlockEntity(ItemHandler.BLOCK, (BlockEntityType)ModBlockEntities.CORE_GENERATOR.get(), (be, side) -> be.getOutputHandler());
+                                                                                                                           ^
+  symbol:   method getOutputHandler()
+  location: variable be of type BlockEntity
+/workspaces/earthcore-2-/src/main/java/com/example/earthcore/EarthCore.java:33: error: cannot find symbol
+      event.registerBlockEntity(ItemHandler.BLOCK, (BlockEntityType)ModBlockEntities.ORE_SYNTHESIZER.get(), (be, side) -> be.getAutomationHandler());
+                                                                                                                            ^
+  symbol:   method getAutomationHandler()
+  location: variable be of type BlockEntity
+/workspaces/earthcore-2-/src/main/java/com/example/earthcore/EarthCore.java:34: error: cannot find symbol
+      event.registerBlockEntity(EnergyStorage.BLOCK, (BlockEntityType)ModBlockEntities.ORE_SYNTHESIZER.get(), (be, side) -> be.getEnergy());
+                                                                                                                              ^
+  symbol:   method getEnergy()
+  location: variable be of type BlockEntity
+/workspaces/earthcore-2-/src/main/java/com/example/earthcore/EarthCore.java:35: error: cannot find symbol
+      event.registerBlockEntity(FluidHandler.BLOCK, (BlockEntityType)ModBlockEntities.ORE_SYNTHESIZER.get(), (be, side) -> be.getTank());
+                                                                                                                             ^
+  symbol:   method getTank()
+  location: variable be of type BlockEntity
+/workspaces/earthcore-2-/src/main/java/com/example/earthcore/EarthCore.java:36: error: cannot find symbol
+      event.registerBlockEntity(EnergyStorage.BLOCK, (BlockEntityType)ModBlockEntities.GEOTHERMAL_GENERATOR.get(), (be, side) -> be.getEnergy());
+                                                                                                                                   ^
+  symbol:   method getEnergy()
+  location: variable be of type BlockEntity
+/workspaces/earthcore-2-/src/main/java/com/example/earthcore/EarthCore.java:37: error: cannot find symbol
+      event.registerBlockEntity(ItemHandler.BLOCK, (BlockEntityType)ModBlockEntities.GEOTHERMAL_GENERATOR.get(), (be, side) -> be.getAbrasiveInput());
+                                                                                                                                 ^
+  symbol:   method getAbrasiveInput()
+  location: variable be of type BlockEntity
+/workspaces/earthcore-2-/src/main/java/com/example/earthcore/EarthCore.java:38: error: cannot find symbol
+      event.registerBlockEntity(ItemHandler.BLOCK, (BlockEntityType)ModBlockEntities.LOOT_EXTRACTOR.get(), (be, side) -> be.getAutomationHandler());
+                                                                                                                           ^
+  symbol:   method getAutomationHandler()
+  location: variable be of type BlockEntity
+/workspaces/earthcore-2-/src/main/java/com/example/earthcore/EarthCore.java:39: error: cannot find symbol
+      event.registerBlockEntity(ItemHandler.BLOCK, (BlockEntityType)ModBlockEntities.CORE_REFINERY.get(), (be, side) -> be.getAutomationHandler());
+                                                                                                                          ^
+  symbol:   method getAutomationHandler()
+  location: variable be of type BlockEntity
+/workspaces/earthcore-2-/src/main/java/com/example/earthcore/EarthCore.java:40: error: cannot find symbol
+      event.registerBlockEntity(EnergyStorage.BLOCK, (BlockEntityType)ModBlockEntities.CORE_REFINERY.get(), (be, side) -> be.getEnergy());
+                                                                                                                            ^
+  symbol:   method getEnergy()
+  location: variable be of type BlockEntity
+/workspaces/earthcore-2-/src/main/java/com/example/earthcore/EarthCore.java:41: error: cannot find symbol
+      event.registerBlockEntity(FluidHandler.BLOCK, (BlockEntityType)ModBlockEntities.CORE_REFINERY.get(), (be, side) -> be.getFluidHandler());
+                                                                                                                           ^
+  symbol:   method getFluidHandler()
+  location: variable be of type BlockEntity
+/workspaces/earthcore-2-/src/main/java/com/example/earthcore/CoreRefineryBlockEntity.java:223: error: incompatible types: Object cannot be converted to RecipeHolder<CoreRefineryRecipe>
+         for (RecipeHolder<CoreRefineryRecipe> holder : this.level.getRecipeManager().getAllRecipesFor((RecipeType)ModRecipes.CORE_REFINERY_TYPE.get())) {
+                                                                                                      ^
+/workspaces/earthcore-2-/src/main/java/com/example/earthcore/CoreRefineryBlockEntity.java:236: error: incompatible types: Object cannot be converted to RecipeHolder<CoreRefineryRecipe>
+      for (RecipeHolder<CoreRefineryRecipe> holder : level.getRecipeManager().getAllRecipesFor((RecipeType)ModRecipes.CORE_REFINERY_TYPE.get())) {
+                                                                                              ^
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Note: Some input files use unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+12 errors
+
+> Task :compileJava FAILED
+
+[Incubating] Problems report is available at: file:///workspaces/earthcore-2-/build/reports/problems/problems-report.html
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':compileJava' (registered by plugin class 'org.gradle.api.plugins.JavaBasePlugin').
+> Compilation failed; see the compiler output below.
+  /workspaces/earthcore-2-/src/main/java/com/example/earthcore/EarthCore.java:32: error: cannot find symbol
+        event.registerBlockEntity(ItemHandler.BLOCK, (BlockEntityType)ModBlockEntities.CORE_GENERATOR.get(), (be, side) -> be.getOutputHandler());
+                                                                                                                             ^
+    symbol:   method getOutputHandler()
+    location: variable be of type BlockEntity
+  12 errors
+
+* Try:
+> Check your code and dependencies to fix the compilation error(s)
+> Run with --scan to get full insights from a Build Scan (powered by Develocity).
+
+BUILD FAILED in 1m 10s
+2 actionable tasks: 2 executed
+Some of the file system contents retained in the virtual file system are on file systems that Gradle doesn't support watching. The relevant state was discarded to ensure changes to these locations are properly detected. You can override this by explicitly enabling file system watching.

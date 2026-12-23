@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "earthcore:block/core_generator"
+    },
+    "facing=east": {
+      "model": "earthcore:block/core_generator",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "earthcore:block/core_generator",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "earthcore:block/core_generator",
+      "y": 270
+    }
+  }
+}

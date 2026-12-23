@@ -1,0 +1,13 @@
+{
+  "loot_table": "minecraft:chests/desert_pyramid",
+  "fallback_blocks": {
+    "minecraft:sandstone": 900,
+    "minecraft:cut_sandstone": 150,
+    "minecraft:chiseled_sandstone": 50,
+    "minecraft:sandstone_stairs": 100,
+    "minecraft:sandstone_slab": 60,
+    "minecraft:orange_terracotta": 60,
+    "minecraft:blue_terracotta": 20,
+    "minecraft:tnt": 9
+  }
+}

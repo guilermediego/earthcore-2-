@@ -1,0 +1,11 @@
+{
+  "loot_table": "minecraft:chests/woodland_mansion",
+  "fallback_blocks": {
+    "minecraft:dark_oak_planks": 9000,
+    "minecraft:cobblestone": 6000,
+    "minecraft:dark_oak_log": 1500,
+    "minecraft:red_carpet": 600,
+    "minecraft:glass_pane": 400
+  },
+  "fraction": 0.09
+}

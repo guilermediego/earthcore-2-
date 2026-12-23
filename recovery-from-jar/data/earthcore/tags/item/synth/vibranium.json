@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "#c:ores/vibranium",
+      "required": false
+    },
+    {
+      "id": "allthemodium:vibranium_ore",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "loot_table": "minecraft:chests/ancient_city",
+  "templates": [
+    "minecraft:ancient_city/city_center/city_center_1",
+    "minecraft:ancient_city/city_center/city_center_2",
+    "minecraft:ancient_city/city_center/city_center_3"
+  ],
+  "fallback_blocks": {
+    "minecraft:deepslate_bricks": 12000,
+    "minecraft:deepslate_tiles": 8000,
+    "minecraft:polished_deepslate": 3000,
+    "minecraft:cracked_deepslate_bricks": 1000,
+    "minecraft:sculk": 3000,
+    "minecraft:soul_lantern": 200
+  },
+  "fraction": 0.09
+}

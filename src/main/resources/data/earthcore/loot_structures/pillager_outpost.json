@@ -1,0 +1,14 @@
+{
+  "loot_table": "minecraft:chests/pillager_outpost",
+  "templates": [
+    "minecraft:pillager_outpost/watchtower",
+    "minecraft:pillager_outpost/base_plate"
+  ],
+  "fallback_blocks": {
+    "minecraft:dark_oak_log": 70,
+    "minecraft:dark_oak_planks": 110,
+    "minecraft:cobblestone": 120,
+    "minecraft:oak_planks": 40,
+    "minecraft:dark_oak_fence": 24
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "loot_table": "minecraft:chests/stronghold_corridor",
+  "fallback_blocks": {
+    "minecraft:stone_bricks": 2200,
+    "minecraft:mossy_stone_bricks": 500,
+    "minecraft:cracked_stone_bricks": 500,
+    "minecraft:chiseled_stone_bricks": 100,
+    "minecraft:cobblestone": 300,
+    "minecraft:stone_brick_stairs": 150,
+    "minecraft:stone_brick_slab": 80,
+    "minecraft:oak_planks": 200,
+    "minecraft:bookshelf": 60,
+    "minecraft:iron_bars": 80,
+    "minecraft:torch": 30
+  },
+  "fraction": 0.09
+}

@@ -1,0 +1,9 @@
+{
+  "loot_table": "minecraft:chests/underwater_ruin_big",
+  "fallback_blocks": {
+    "minecraft:stone_bricks": 150,
+    "minecraft:mossy_stone_bricks": 60,
+    "minecraft:cracked_stone_bricks": 40,
+    "minecraft:chiseled_stone_bricks": 15
+  }
+}

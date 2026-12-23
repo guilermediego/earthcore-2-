@@ -1,0 +1,22 @@
+{
+  "type": "earthcore:core_refinery",
+  "ingredient": {
+    "item": "minecraft:netherite_ingot"
+  },
+  "ingredient_count": 1,
+  "alloy": 500,
+  "water": 250,
+  "energy_per_tick": 120,
+  "time": 200,
+  "mode": "iron_nickel",
+  "results": [
+    {
+      "id": "earthcore:refined_core_iron",
+      "count": 1
+    },
+    {
+      "id": "earthcore:refined_core_nickel",
+      "count": 1
+    }
+  ]
+}

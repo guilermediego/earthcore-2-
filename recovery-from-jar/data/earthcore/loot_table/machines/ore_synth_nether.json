@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:empty",
+  "pools": [
+    {
+      "rolls": 1.0,
+      "entries": [
+        {
+          "type": "minecraft:tag",
+          "name": "c:ores/quartz",
+          "expand": true,
+          "weight": 100
+        },
+        {
+          "type": "minecraft:tag",
+          "name": "c:ores/gold",
+          "expand": true,
+          "weight": 60
+        }
+      ]
+    }
+  ]
+}

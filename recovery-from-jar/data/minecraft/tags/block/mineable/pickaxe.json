@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "earthcore:core_generator",
+    "earthcore:ore_synthesizer",
+    "earthcore:geothermal_generator",
+    "earthcore:loot_extractor",
+    "earthcore:core_gate",
+    "earthcore:core_refinery"
+  ]
+}

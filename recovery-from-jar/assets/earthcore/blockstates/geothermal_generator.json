@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "earthcore:block/geothermal_generator"
+    },
+    "facing=east": {
+      "model": "earthcore:block/geothermal_generator",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "earthcore:block/geothermal_generator",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "earthcore:block/geothermal_generator",
+      "y": 270
+    }
+  }
+}

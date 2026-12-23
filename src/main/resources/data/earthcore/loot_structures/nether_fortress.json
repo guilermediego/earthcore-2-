@@ -1,0 +1,12 @@
+{
+  "loot_table": "minecraft:chests/nether_bridge",
+  "fallback_blocks": {
+    "minecraft:nether_bricks": 5000,
+    "minecraft:nether_brick_fence": 600,
+    "minecraft:nether_brick_stairs": 400,
+    "minecraft:nether_brick_slab": 100,
+    "minecraft:nether_wart": 60,
+    "minecraft:soul_sand": 60
+  },
+  "fraction": 0.09
+}

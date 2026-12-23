@@ -1,0 +1,13 @@
+{
+  "loot_table": "minecraft:chests/ruined_portal",
+  "templates": [
+    "minecraft:ruined_portal/portal_1"
+  ],
+  "fallback_blocks": {
+    "minecraft:netherrack": 25,
+    "minecraft:obsidian": 10,
+    "minecraft:stone_bricks": 8,
+    "minecraft:magma_block": 4,
+    "minecraft:gold_block": 1
+  }
+}

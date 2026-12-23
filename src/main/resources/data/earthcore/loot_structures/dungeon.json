@@ -1,0 +1,7 @@
+{
+  "loot_table": "minecraft:chests/simple_dungeon",
+  "fallback_blocks": {
+    "minecraft:cobblestone": 90,
+    "minecraft:mossy_cobblestone": 70
+  }
+}

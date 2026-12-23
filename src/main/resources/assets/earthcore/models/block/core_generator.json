@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "earthcore:block/core_generator_front",
+    "down": "earthcore:block/core_generator_bottom",
+    "up": "earthcore:block/core_generator_top",
+    "north": "earthcore:block/core_generator_front",
+    "south": "earthcore:block/core_generator_back",
+    "east": "earthcore:block/core_generator_left",
+    "west": "earthcore:block/core_generator_right"
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "type": "minecraft:empty",
+  "pools": [
+    {
+      "rolls": 1.0,
+      "entries": [
+        {
+          "type": "minecraft:tag",
+          "name": "c:ores/coal",
+          "expand": true,
+          "weight": 100
+        },
+        {
+          "type": "minecraft:tag",
+          "name": "c:ores/copper",
+          "expand": true,
+          "weight": 100
+        },
+        {
+          "type": "minecraft:tag",
+          "name": "c:ores/iron",
+          "expand": true,
+          "weight": 100
+        },
+        {
+          "type": "minecraft:tag",
+          "name": "c:ores/tin",
+          "expand": true,
+          "weight": 80
+        },
+        {
+          "type": "minecraft:tag",
+          "name": "c:ores/lead",
+          "expand": true,
+          "weight": 80
+        },
+        {
+          "type": "minecraft:tag",
+          "name": "c:ores/aluminum",
+          "expand": true,
+          "weight": 80
+        },
+        {
+          "type": "minecraft:tag",
+          "name": "c:ores/zinc",
+          "expand": true,
+          "weight": 70
+        },
+        {
+          "type": "minecraft:tag",
+          "name": "c:ores/nickel",
+          "expand": true,
+          "weight": 60
+        },
+        {
+          "type": "minecraft:tag",
+          "name": "c:ores/silver",
+          "expand": true,
+          "weight": 50
+        },
+        {
+          "type": "minecraft:tag",
+          "name": "c:ores/gold",
+          "expand": true,
+          "weight": 50
+        },
+        {
+          "type": "minecraft:tag",
+          "name": "c:ores/redstone",
+          "expand": true,
+          "weight": 50
+        },
+        {
+          "type": "minecraft:tag",
+          "name": "c:ores/lapis",
+          "expand": true,
+          "weight": 50
+        },
+        {
+          "type": "minecraft:tag",
+          "name": "c:ores/osmium",
+          "expand": true,
+          "weight": 40
+        },
+        {
+          "type": "minecraft:tag",
+          "name": "c:ores/uranium",
+          "expand": true,
+          "weight": 30
+        },
+        {
+          "type": "minecraft:tag",
+          "name": "c:ores/platinum",
+          "expand": true,
+          "weight": 20
+        },
+        {
+          "type": "minecraft:tag",
+          "name": "c:ores/iridium",
+          "expand": true,
+          "weight": 12
+        },
+        {
+          "type": "minecraft:tag",
+          "name": "c:ores/diamond",
+          "expand": true,
+          "weight": 25
+        },
+        {
+          "type": "minecraft:tag",
+          "name": "c:ores/emerald",
+          "expand": true,
+          "weight": 15
+        },
+        {
+          "type": "minecraft:tag",
+          "name": "earthcore:synth/allthemodium",
+          "expand": true,
+          "weight": 10
+        }
+      ]
+    }
+  ]
+}

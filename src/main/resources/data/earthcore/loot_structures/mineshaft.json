@@ -1,0 +1,11 @@
+{
+  "loot_table": "minecraft:chests/abandoned_mineshaft",
+  "fallback_blocks": {
+    "minecraft:oak_planks": 300,
+    "minecraft:oak_fence": 250,
+    "minecraft:oak_log": 80,
+    "minecraft:rail": 150,
+    "minecraft:cobweb": 100,
+    "minecraft:torch": 30
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "loot_table": "minecraft:chests/shipwreck_treasure",
+  "templates": [
+    "minecraft:shipwreck/with_mast"
+  ],
+  "fallback_blocks": {
+    "minecraft:oak_planks": 330,
+    "minecraft:oak_log": 150,
+    "minecraft:oak_stairs": 80,
+    "minecraft:oak_slab": 70,
+    "minecraft:oak_fence": 45,
+    "minecraft:white_wool": 50
+  }
+}

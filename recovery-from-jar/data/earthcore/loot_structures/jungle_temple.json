@@ -1,0 +1,12 @@
+{
+  "loot_table": "minecraft:chests/jungle_temple",
+  "fallback_blocks": {
+    "minecraft:mossy_cobblestone": 520,
+    "minecraft:cobblestone": 240,
+    "minecraft:cobblestone_stairs": 70,
+    "minecraft:chiseled_stone_bricks": 20,
+    "minecraft:vine": 30,
+    "minecraft:lever": 3,
+    "minecraft:tripwire_hook": 2
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "earthcore:block/core_refinery_front",
+    "down": "earthcore:block/core_refinery_bottom",
+    "up": "earthcore:block/core_refinery_top",
+    "north": "earthcore:block/core_refinery_front",
+    "south": "earthcore:block/core_refinery_back",
+    "east": "earthcore:block/core_refinery_left",
+    "west": "earthcore:block/core_refinery_right"
+  }
+}

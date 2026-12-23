@@ -1,0 +1,11 @@
+{
+  "type": "earthcore:earth_core",
+  "generator": {
+    "type": "minecraft:noise",
+    "settings": "earthcore:earth_core",
+    "biome_source": {
+      "type": "minecraft:fixed",
+      "biome": "earthcore:earth_core"
+    }
+  }
+}

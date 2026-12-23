@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "#c:ores/allthemodium",
+      "required": false
+    },
+    {
+      "id": "allthemodium:allthemodium_ore",
+      "required": false
+    }
+  ]
+}

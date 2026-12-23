@@ -1,0 +1,13 @@
+{
+  "loot_table": "minecraft:chests/village/village_plains_house",
+  "templates": [
+    "minecraft:village/plains/houses/plains_small_house_1"
+  ],
+  "fallback_blocks": {
+    "minecraft:oak_planks": 90,
+    "minecraft:cobblestone": 70,
+    "minecraft:oak_log": 30,
+    "minecraft:glass_pane": 10,
+    "minecraft:oak_stairs": 20
+  }
+}
