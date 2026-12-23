@@ -56,3 +56,9 @@ Removido o envio de FE; produção de fragmentos inalterada. Build falhou (plugi
 
 ## Minério de Meteorito (23/12/2026): implementado, NÃO verificado
 12000 ticks por ciclo; AE2 (pedra celeste, Certus) e SCC (somente scc:star_shard); upgrades Velocidade, Produção e Paralelo. Não testado em jogo nem com os mods. Build falhou (plugin do NeoForge inacessível).
+
+## Ore Synthesizer: origem por dimensão (23/12/2026), NÃO verificado em jogo
+Origem: tags earthcore:synth/*, depois a geração de mundo registrada, depois c:ores_in_ground/*. Minério sem nenhuma dessas informações segue a tabela da dimensão. Itens já armazenados ou em produção são preservados.
+
+## Aba Criativa Earth Core (23/12/2026), NÃO verificada em jogo
+ModCreativeTabs.java; as entradas nas abas do jogo base foram mantidas.

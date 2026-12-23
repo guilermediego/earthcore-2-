@@ -20,6 +20,7 @@ public class EarthCore {
       ModItems.ITEMS.register(modBus);
       ModBlockEntities.BLOCK_ENTITIES.register(modBus);
       ModMenus.MENUS.register(modBus);
+      ModCreativeTabs.TABS.register(modBus);
       ModFluids.FLUID_TYPES.register(modBus);
       ModFluids.FLUIDS.register(modBus);
       ModRecipes.RECIPE_TYPES.register(modBus);

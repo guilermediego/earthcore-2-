@@ -1,4 +1,5 @@
 {
+  "itemGroup.earthcore": "Earth Core",
   "block.earthcore.meteorite_ore": "Minério de Meteorito",
   "block.earthcore.core_generator": "Gerador do Núcleo",
   "item.earthcore.core_shard": "Fragmento do Núcleo",

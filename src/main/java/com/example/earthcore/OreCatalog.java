@@ -6,26 +6,33 @@ import com.google.gson.JsonObject;
 import com.mojang.serialization.JsonOps;
 import java.util.ArrayList;
 import java.util.HashMap;
+import java.util.HashSet;
 import java.util.LinkedHashSet;
 import java.util.List;
 import java.util.Map;
 import java.util.Set;
 import java.util.Map.Entry;
 import net.minecraft.core.Holder;
+import net.minecraft.core.HolderSet;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.server.MinecraftServer;
+import net.minecraft.server.level.ServerLevel;
 import net.minecraft.tags.TagKey;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.level.Level;
+import net.minecraft.world.level.biome.Biome;
 import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.chunk.ChunkGenerator;
 import net.minecraft.world.level.storage.loot.LootTable;
+import net.minecraft.world.level.levelgen.feature.configurations.OreConfiguration;
 import net.neoforged.fml.ModList;
+import net.minecraft.world.level.levelgen.placement.PlacedFeature;
 
 public final class OreCatalog {
    private static final ResourceKey<LootTable> TABLE_OVERWORLD = tableKey("ore_synth");
@@ -38,8 +45,11 @@ public final class OreCatalog {
    private static final TagKey<Item> ORIGIN_OVERWORLD = originTag("allthemodium");
    private static final TagKey<Item> ORIGIN_NETHER = originTag("vibranium");
    private static final TagKey<Item> ORIGIN_END = originTag("unobtainium");
+   private static final TagKey<Item> STONE_ORES = TagKey.create(Registries.ITEM, ResourceLocation.parse("c:ores_in_ground/stone"));
+   private static final TagKey<Item> END_STONE_ORES = TagKey.create(Registries.ITEM, ResourceLocation.parse("c:ores_in_ground/end_stone"));
    private static final Map<ResourceKey<Level>, List<Item>> CACHE = new HashMap<>();
    private static final Map<Item, List<ResourceLocation>> DIMENSIONS = new HashMap<>();
+   private static final Map<Item, Set<ResourceKey<Level>>> GENERATED = new HashMap<>();
    private static Object cacheOwner;
 
    private OreCatalog() {
@@ -83,22 +93,58 @@ public final class OreCatalog {
       return DIMENSIONS.getOrDefault(item, List.of());
    }
 
-   public static boolean isAllowed(ItemStack stack, ResourceKey<Level> dimension) {
-      if (dimension == Level.OVERWORLD || dimension == Level.NETHER || dimension == Level.END) {
-         // Origem conhecida (Allthemodium) vale mais que as tags genéricas.
-         ResourceKey<Level> origin = stack.is(ORIGIN_OVERWORLD) ? Level.OVERWORLD
-            : stack.is(ORIGIN_NETHER) ? Level.NETHER : stack.is(ORIGIN_END) ? Level.END : null;
-         if (origin != null) {
-            return dimension == origin;
+   public static boolean isAllowed(MinecraftServer server, ItemStack stack, ResourceKey<Level> dimension) {
+      if (stack.is(DEEPSLATE_ORES)) {
+         return false;
+      }
+
+      if (dimension != Level.OVERWORLD && dimension != Level.NETHER && dimension != Level.END) {
+         // Outras dimensões: vale a tabela própria do datapack, com a regra anterior.
+         return !stack.is(NETHERRACK_ORES);
+      }
+
+      ResourceKey<Level> marked = stack.is(ORIGIN_OVERWORLD) ? Level.OVERWORLD
+         : stack.is(ORIGIN_NETHER) ? Level.NETHER : stack.is(ORIGIN_END) ? Level.END : null;
+      Set<ResourceKey<Level>> ground = new HashSet<>();
+      if (stack.is(STONE_ORES)) {
+         ground.add(Level.OVERWORLD);
+      }
+      if (stack.is(NETHERRACK_ORES)) {
+         ground.add(Level.NETHER);
+      }
+      if (stack.is(END_STONE_ORES)) {
+         ground.add(Level.END);
+      }
+
+      return OreOrigin.allowed(dimension, marked, generatedIn(server).getOrDefault(stack.getItem(), Set.of()), ground);
+   }
+
+   // Lê, dos registros do servidor, quais dimensões geram cada minério (inclui os biome modifiers dos mods).
+   private static Map<Item, Set<ResourceKey<Level>>> generatedIn(MinecraftServer server) {
+      if (GENERATED.isEmpty()) {
+         for (ServerLevel level : server.getAllLevels()) {
+            ChunkGenerator generator = level.getChunkSource().getGenerator();
+
+            for (Holder<Biome> biome : generator.getBiomeSource().possibleBiomes()) {
+               for (HolderSet<PlacedFeature> step : generator.getBiomeGenerationSettings(biome).features()) {
+                  for (Holder<PlacedFeature> placed : step) {
+                     placed.value().getFeatures().forEach(feature -> {
+                        if (feature.config() instanceof OreConfiguration ore) {
+                           for (OreConfiguration.TargetBlockState target : ore.targetStates) {
+                              Item item = target.state.getBlock().asItem();
+                              if (item != Items.AIR) {
+                                 GENERATED.computeIfAbsent(item, k -> new HashSet<>()).add(level.dimension());
+                              }
+                           }
+                        }
+                     });
+                  }
+               }
+            }
          }
       }
 
-      if (stack.is(DEEPSLATE_ORES)) {
-         return false;
-      } else {
-         boolean netherOre = stack.is(NETHERRACK_ORES);
-         return dimension == Level.NETHER ? netherOre : !netherOre;
-      }
+      return GENERATED;
    }
 
    public static boolean isOre(Item item) {
@@ -119,6 +165,7 @@ public final class OreCatalog {
          cacheOwner = owner;
          CACHE.clear();
          DIMENSIONS.clear();
+         GENERATED.clear();
       }
    }
 
@@ -128,20 +175,20 @@ public final class OreCatalog {
       LootTable.DIRECT_CODEC
          .encodeStart(server.registryAccess().createSerializationContext(JsonOps.INSTANCE), table)
          .result()
-         .ifPresent(json -> collect(json, found, dimension));
+         .ifPresent(json -> collect(server, json, found, dimension));
       return List.copyOf(found);
    }
 
-   private static void collect(JsonElement json, Set<Item> found, ResourceKey<Level> dimension) {
+   private static void collect(MinecraftServer server, JsonElement json, Set<Item> found, ResourceKey<Level> dimension) {
       if (json instanceof JsonArray array) {
-         array.forEach(element -> collect(element, found, dimension));
+         array.forEach(element -> collect(server, element, found, dimension));
       } else if (json instanceof JsonObject object) {
          String type = object.has("type") && object.get("type").isJsonPrimitive() ? object.get("type").getAsString() : "";
          String name = object.has("name") && object.get("name").isJsonPrimitive() ? object.get("name").getAsString() : null;
          if (name != null && type.equals("minecraft:item")) {
             ResourceLocation id = ResourceLocation.tryParse(name);
             if (id != null) {
-               BuiltInRegistries.ITEM.getOptional(id).ifPresent(item -> add(item, found, dimension, true));
+               BuiltInRegistries.ITEM.getOptional(id).ifPresent(item -> add(server, item, found, dimension, true));
             }
          } else if (name != null && type.equals("minecraft:tag")) {
             ResourceLocation id = ResourceLocation.tryParse(name);
@@ -149,7 +196,7 @@ public final class OreCatalog {
                TagKey<Item> tag = TagKey.create(Registries.ITEM, id);
 
                for (Holder<Item> holder : BuiltInRegistries.ITEM.getTagOrEmpty(tag)) {
-                  add((Item)holder.value(), found, dimension, false);
+                  add(server, (Item)holder.value(), found, dimension, false);
                }
             }
          }
@@ -157,15 +204,15 @@ public final class OreCatalog {
          for (Entry<String, JsonElement> entry : object.entrySet()) {
             JsonElement value = entry.getValue();
             if (value.isJsonArray() || value.isJsonObject()) {
-               collect(value, found, dimension);
+               collect(server, value, found, dimension);
             }
          }
       }
    }
 
-   private static void add(Item item, Set<Item> found, ResourceKey<Level> dimension, boolean explicit) {
+   private static void add(MinecraftServer server, Item item, Set<Item> found, ResourceKey<Level> dimension, boolean explicit) {
       if (item != null && item != Items.AIR) {
-         if ((explicit || isOre(item)) && isAllowed(new ItemStack(item), dimension)) {
+         if ((explicit || isOre(item)) && isAllowed(server, new ItemStack(item), dimension)) {
             found.add(item);
          }
       }
